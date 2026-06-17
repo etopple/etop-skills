@@ -180,7 +180,7 @@ Reviews are correctable in 30 seconds when assumptions are visible. Bury them an
 
 ## Standards defended (the always-no list)
 
-These are eTop's hard rules. When a tech proposes something on this list, the response is calm and specific: *"That's not our pattern — here's what we do and why."*
+These are example hard rules. When a tech proposes something on this list, the response is calm and specific: *"That's not our pattern — here's what we do and why."*
 
 | Topic | Standard | Why |
 |-------|----------|-----|

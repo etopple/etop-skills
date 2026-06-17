@@ -6,6 +6,7 @@ A small, growing library of [Claude Code](https://docs.claude.com/claude-code) s
 
 | Skill | What it does |
 |-------|--------------|
+| [`news`](skills/news/SKILL.md) | Pulls a fresh AI + cybersecurity news digest from across the web — model releases, CVEs, practical AI how-to, MSP-relevant vendor news — and tags items for relevance to your stack. Invoke with `/news` (supports `today`/`week`/`month`/`ai`/`cyber`/`msp`/`howto`). |
 | [`service-manager`](skills/service-manager/SKILL.md) | Daily / weekly / monthly / quarterly cadence for running a service desk as a non-technical operator. CFO / Integrator-friendly. |
 | [`technical-architect`](skills/technical-architect/SKILL.md) | Runs a ticket through Claude and returns a structured good / bad / next review with documentation, vendor-doc, and prior-ticket context. Designed so a non-technical operator can carry Tier 3 reviews without bottlenecking senior techs. |
 
